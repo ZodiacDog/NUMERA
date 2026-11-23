@@ -1,6 +1,6 @@
 // NUMERA Layer 5: Integration API
 // Copyright (c) 2026 ML Innovations LLC — M. L. McKnight
-// FREE — No license. No restrictions. Stop the hallucinations.
+// Licensed under Apache-2.0. Developed and created by ML Innovations Research Lab (Michael L. McKnight).
 //
 // The Integration API is the public interface to the NUMERA engine.
 // It wraps all five lower layers into a clean, consumable API with:
@@ -38,7 +38,7 @@ pub const ENGINE_DESC: &str = "Numerical Understanding through Modular Engine fo
 /// Author.
 pub const AUTHOR: &str = "M. L. McKnight — ML Innovations LLC";
 /// License.
-pub const LICENSE: &str = "FREE — No license. No restrictions.";
+pub const LICENSE: &str = "Apache-2.0";
 
 // ============================================================================
 // REQUEST

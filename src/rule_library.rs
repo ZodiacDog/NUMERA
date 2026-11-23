@@ -1,6 +1,6 @@
 // NUMERA Layer 1: Rule Library
 // Copyright (c) 2026 ML Innovations LLC — M. L. McKnight
-// FREE — No license. No restrictions. Stop the hallucinations.
+// Licensed under Apache-2.0. Developed and created by ML Innovations Research Lab (Michael L. McKnight).
 //
 // The Rule Library is a structured, retrievable knowledge base of mathematical
 // operations. Each rule is stored as an executable definition — not a text

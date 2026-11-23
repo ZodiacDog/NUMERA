@@ -17,10 +17,10 @@
 
 **Integration:** JSON API compatible with any LLM tool-use framework. Sub-millisecond latency. ~1-2 engineering weeks to deploy.
 
-**Cost:** Free. No license. No restrictions. No fees.
+**License:** Apache-2.0. See LICENSE and NOTICE.
 
 **Safety Thesis:** Mathematical hallucination is a safety failure hiding in plain sight. The solution should not be monetized. NUMERA exists to make deterministic math achievable for every AI system.
 
 **Origin:** Founded on the ML Identity equation (a + a² + b = b² where b = a + 1), discovered 1999.
 
-**Author:** M. L. McKnight · Founder & CTO, ML Innovations LLC · Pheba, Mississippi · ml.innovations.research.lab@gmail.com
+**Author:** M. L. McKnight · Founder & CTO, ML Innovations LLC · Pheba, Mississippi · ml.innovation.research.lab@gmail.com

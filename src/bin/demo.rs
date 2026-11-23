@@ -1,7 +1,7 @@
 // ============================================================================
 // NUMERA v0.1.0 — Full Stack Demonstration
 // ML Innovations LLC — M. L. McKnight — Pheba, Mississippi
-// FREE — No license. No restrictions. Stop the hallucinations.
+// Licensed under Apache-2.0. Developed and created by ML Innovations Research Lab (Michael L. McKnight).
 // ============================================================================
 
 use numera::integration::{self, Numera};

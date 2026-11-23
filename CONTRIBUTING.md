@@ -32,4 +32,4 @@ Do not submit code that introduces non-deterministic behavior into mathematical 
 
 ## Contact
 
-M. L. McKnight — ml.innovations.research.lab@gmail.com
+M. L. McKnight — ml.innovation.research.lab@gmail.com

@@ -1,6 +1,6 @@
 // NUMERA Layer 3: Retrieval Layer
 // Copyright (c) 2026 ML Innovations LLC — M. L. McKnight
-// FREE — No license. No restrictions. Stop the hallucinations.
+// Licensed under Apache-2.0. Developed and created by ML Innovations Research Lab (Michael L. McKnight).
 //
 // The Retrieval Layer is NUMERA's deterministic RAG. Given a classified
 // pattern from the Pattern Engine (Layer 2), it retrieves the exact,

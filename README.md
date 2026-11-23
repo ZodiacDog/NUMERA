@@ -4,7 +4,7 @@
 
 **A deterministic mathematical intelligence engine that eliminates mathematical hallucination in AI systems.**
 
-Built by [M. L. McKnight](mailto:ml.innovations.research.lab@gmail.com) · ML Innovations LLC · Pheba, Mississippi
+Built by [M. L. McKnight](mailto:ml.innovation.research.lab@gmail.com) · ML Innovations LLC · Pheba, Mississippi
 
 ---
 
@@ -51,22 +51,26 @@ NUMERA does not predict mathematical answers. It retrieves known values and appl
 | 0 | Core Arithmetic | 4 | add, subtract, multiply, divide |
 | 1 | Extended Arithmetic | 7 | multi-digit operations, order of operations, place value |
 | 2 | Properties | 6 | commutative, associative, distributive, identity, inverse |
-| 3 | Pre-Algebra | 16 | fractions, decimals, percentages, exponents, roots, GCD/LCM |
-| 4 | Algebra | 14 | variables, equations, polynomials, factoring, functions |
-| 5 | Advanced Algebra | 16 | systems, matrices, complex numbers, sequences, logarithms |
-| 6 | Trigonometry | 10 | trig functions, identities, unit circle, law of sines/cosines |
-| 7 | Calculus | 11 | limits, derivatives, integrals, Taylor series, ODEs |
-| 8 | Linear Algebra | 10 | vectors, eigenvalues, determinants, projections |
-| 9 | Abstract & Applied | 17 | modular arithmetic, primes, combinatorics, statistics, ML Identity |
+| 3 | Pre-Algebra | 18 | fractions, decimals, percentages, exponents, roots, GCD/LCM |
+| 4 | Algebra | 13 | variables, equations, polynomials, factoring, functions |
+| 5 | Advanced Algebra | 15 | systems, matrices, complex numbers, sequences, logarithms |
+| 6 | Trigonometry | 8 | trig functions, identities, unit circle, law of sines/cosines |
+| 7 | Calculus | 14 | limits, derivatives, integrals, Taylor series, ODEs |
+| 8 | Linear Algebra | 12 | vectors, eigenvalues, determinants, projections |
+| 9 | Abstract & Applied | 14 | modular arithmetic, primes, combinatorics, statistics, ML Identity |
 | | **TOTAL** | **111** | |
+
+Per-domain counts were taken from the rule library in this repository
+(2026-11 audit). The total is still 111; several tier counts in the
+earlier README did not match the library.
 
 ### Dual Implementation
 
 | Implementation | Lines | Tests | Status |
 |---------------|-------|-------|--------|
-| **Rust** | 9,046 | 332 | Production — compiled, memory-safe, zero dependencies |
-| **SCRAWL** | 2,860 | 38 self-tests | Agent-native — ROSETTA pseudocode, SCRAWL VM executable |
-| **Grand Total** | **11,906** | **370** | **0 failures** |
+| **Rust** | 9,046 | 330 unit + 2 doctests | `cargo test` in the 2026-11 audit: all passed |
+| **SCRAWL** | 2,860 | 38 self-tests in source | Not executed in this repo (no SCRAWL VM is bundled) |
+| **Grand Total** | **11,906** | Rust tests + documented SCRAWL self-tests | Rust tests passed; SCRAWL self-tests were not run |
 
 ### Exhaustive Verification
 
@@ -87,7 +91,7 @@ NUMERA doesn't just test samples. It exhaustively verifies:
 
 ```bash
 # Clone it
-git clone https://github.com/mlinnovationsllc/numera.git
+git clone https://github.com/ZodiacDog/NUMERA.git
 cd numera
 
 # Run the tests — see for yourself
@@ -207,19 +211,17 @@ Mathematical reliability should not be a competitive advantage. It should be a *
 
 NUMERA exists to make that standard achievable for every AI system.
 
-## Free. No License. Stop the Hallucinations.
+## License
 
-This code is **free**. Not "free as in MIT/Apache." Not "free as in some open-source license you need a lawyer to read." **Free as in: take it. Use it. Ship it. Modify it. Don't ask permission. Don't pay anyone. Don't sign anything.**
+NUMERA is licensed under the **Apache License 2.0**. See `LICENSE` and `NOTICE`.
 
-There is no license because you don't need one. The intent is absolute and unconditional:
+Developed and created by ML Innovations Research Lab (Michael L. McKnight).
 
-**Use NUMERA to make AI better at math. Period.**
+The earlier “Free. No license” wording was legally all-rights-reserved.
+Apache-2.0 is the license that actually lets you use, modify, and ship the
+work. Please keep the NOTICE attribution.
 
-If you take this work and integrate it into your system and don't credit the source — well, that says more about you than it does about me, and I won't lose sleep over it. But if you've got a shred of decency, a mention would be appreciated. Either way, the math gets fixed, and that's the point.
-
-Mathematical hallucination is a safety problem. The solution should not be monetized. It should be distributed as widely and as freely as possible until every AI system on Earth gets math right every single time.
-
-**No license. No fees. No strings. No catch. No lawyers. Just stop the hallucinations.**
+The intent is unchanged: use NUMERA to make AI better at math.
 
 ## Design Principles
 
@@ -245,7 +247,7 @@ This identity holds for all real numbers and serves as the Mathematical Root of 
 
 ```
 numera/
-├── Cargo.toml                              # Zero dependencies, no license
+├── Cargo.toml                              # Zero dependencies, Apache-2.0
 ├── README.md
 ├── PROJECT_SUMMARY.md
 ├── CONTRIBUTING.md
@@ -281,7 +283,7 @@ numera/
 Founder & CTO, ML Innovations LLC
 Pheba, Mississippi
 
-Email: [ml.innovations.research.lab@gmail.com](mailto:ml.innovations.research.lab@gmail.com)
+Email: [ml.innovation.research.lab@gmail.com](mailto:ml.innovation.research.lab@gmail.com)
 
 ---
 

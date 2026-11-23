@@ -1,6 +1,6 @@
 // NUMERA Layer 4: Execution Engine
 // Copyright (c) 2026 ML Innovations LLC — M. L. McKnight
-// FREE — No license. No restrictions. Stop the hallucinations.
+// Licensed under Apache-2.0. Developed and created by ML Innovations Research Lab (Michael L. McKnight).
 //
 // The Execution Engine takes a retrieved RuleChain and an AST, then applies
 // rules step-by-step to produce a verified result. Every single-digit

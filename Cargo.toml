@@ -1,16 +1,14 @@
 [package]
 name = "numera"
-version = "1.0.0"
+version = "0.1.0"
 edition = "2021"
-authors = ["M. L. McKnight <ml.innovations.research.lab@gmail.com>"]
+license = "Apache-2.0"
+authors = ["M. L. McKnight <ml.innovation.research.lab@gmail.com>"]
 description = "NUMERA: Numerical Understanding through Modular Engine for Retrieval and Application — A deterministic mathematical intelligence engine for AI systems."
-repository = "https://github.com/mlinnovationsllc/numera"
+repository = "https://github.com/ZodiacDog/NUMERA"
 keywords = ["mathematics", "ai-safety", "deterministic", "verification", "llm"]
 categories = ["mathematics", "science"]
 
-# ═══════════════════════════════════════════════════════════════
-# NO LICENSE. This is FREE. Use it. Stop the hallucinations.
-# ═══════════════════════════════════════════════════════════════
 
 [lib]
 name = "numera"
