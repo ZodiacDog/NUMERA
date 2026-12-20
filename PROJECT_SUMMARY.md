@@ -23,4 +23,4 @@
 
 **Origin:** Founded on the ML Identity equation (a + a² + b = b² where b = a + 1), discovered 1999.
 
-**Author:** M. L. McKnight · Founder & CTO, ML Innovations LLC · Pheba, Mississippi · ml.innovation.research.lab@gmail.com
+**Author:** M. L. McKnight · Founder & CTO, ML Innovations LLC · Pheba, Mississippi · ml.innovations.research.lab@gmail.com

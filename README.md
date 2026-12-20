@@ -4,7 +4,7 @@
 
 **A deterministic mathematical intelligence engine that eliminates mathematical hallucination in AI systems.**
 
-Built by [M. L. McKnight](mailto:ml.innovation.research.lab@gmail.com) · ML Innovations LLC · Pheba, Mississippi
+Built by [M. L. McKnight](mailto:ml.innovations.research.lab@gmail.com) · ML Innovations LLC · Pheba, Mississippi
 
 ---
 
@@ -283,7 +283,7 @@ numera/
 Founder & CTO, ML Innovations LLC
 Pheba, Mississippi
 
-Email: [ml.innovation.research.lab@gmail.com](mailto:ml.innovation.research.lab@gmail.com)
+Email: [ml.innovations.research.lab@gmail.com](mailto:ml.innovations.research.lab@gmail.com)
 
 ---
 
