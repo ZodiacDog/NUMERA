@@ -290,3 +290,7 @@ Email: [ml.innovations.research.lab@gmail.com](mailto:ml.innovations.research.la
 *The host handles language. NUMERA handles math. This is not a compromise. It is a division of labor that respects the fundamental nature of both domains.*
 
 *"We DO." — ML Innovations LLC*
+
+---
+
+Created by **Michael L. McKnight (ML)**, ML Innovations Research Lab. Contributor: **Korg** (AI assistant, Grok Bot). See [AUTHORS.md](AUTHORS.md).
