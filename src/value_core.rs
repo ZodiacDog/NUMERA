@@ -57,12 +57,12 @@ impl Value {
 
     /// Whether this value is even.
     pub const fn is_even(&self) -> bool {
-        self.0 % 2 == 0
+        self.0 & 1 == 0
     }
 
     /// Whether this value is odd.
     pub const fn is_odd(&self) -> bool {
-        self.0 % 2 != 0
+        self.0 & 1 == 1
     }
 
     /// Whether this value is prime.
@@ -94,12 +94,12 @@ impl Value {
 
     /// All digits greater than this value.
     pub fn greater_values(&self) -> Vec<Value> {
-        ((self.0 + 1)..=9).map(|d| Value(d)).collect()
+        ((self.0 + 1)..=9).map(Value).collect()
     }
 
     /// All digits less than this value.
     pub fn lesser_values(&self) -> Vec<Value> {
-        (0..self.0).map(|d| Value(d)).collect()
+        (0..self.0).map(Value).collect()
     }
 
     /// Factor set of this digit.
@@ -107,7 +107,7 @@ impl Value {
         if self.0 == 0 {
             return vec![];
         }
-        (1..=self.0).filter(|&f| self.0 % f == 0).collect()
+        (1..=self.0).filter(|&f| (self.0).checked_rem(f) == Some(0)).collect()
     }
 
     /// Whether this digit evenly divides another digit.
@@ -115,7 +115,7 @@ impl Value {
         if self.0 == 0 {
             return false;
         }
-        other.0 % self.0 == 0
+        (other.0 / self.0) * self.0 == other.0
     }
 }
 

@@ -827,11 +827,10 @@ fn determine_pattern(
     // Check for trig functions -> Tier 6
     let trig_funcs = ["sin", "cos", "tan", "asin", "acos", "atan", "sinh", "cosh", "tanh"];
     if functions.iter().any(|f| trig_funcs.contains(&f.as_str())) {
-        let pattern = if functions.contains(&"sin".to_string()) {
-            PatternType::TrigEvaluation
-        } else if functions.contains(&"cos".to_string()) {
-            PatternType::TrigEvaluation
-        } else if functions.contains(&"tan".to_string()) {
+        let pattern = if functions.contains(&"sin".to_string())
+            || functions.contains(&"cos".to_string())
+            || functions.contains(&"tan".to_string())
+        {
             PatternType::TrigEvaluation
         } else if functions.iter().any(|f| f.starts_with('a')) {
             PatternType::InverseTrig
@@ -1120,6 +1119,7 @@ mod tests {
     }
 
     #[test]
+    #[allow(clippy::approx_constant)] // 3.14 is a decimal literal under test, not an approximation of PI
     fn test_tokenize_decimal() {
         let tokens = tokenize("3.14").unwrap();
         assert_eq!(tokens[0], Token::Number(3.14));
@@ -1243,6 +1243,7 @@ mod tests {
     }
 
     #[test]
+    #[allow(clippy::approx_constant)] // 3.14 is a decimal literal under test, not an approximation of PI
     fn test_parse_decimal() {
         let ast = parse("3.14").unwrap();
         assert_eq!(ast, AstNode::Number(3.14));

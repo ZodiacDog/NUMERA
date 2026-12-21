@@ -548,7 +548,7 @@ impl ExecutionEngine {
                     Ok(MathValue::Integer(result))
                 } else {
                     // Negative exponent: 1 / b^|e|
-                    let pos_exp = (-*e) as i64;
+                    let pos_exp = -*e;
                     let mut denom: i64 = 1;
                     for _ in 0..pos_exp {
                         denom = self.mul_integers(denom, *b, steps, rules);
@@ -798,7 +798,7 @@ impl ExecutionEngine {
 
             "gcd" => {
                 rules.push("compute_gcd".to_string());
-                if let (Some(a), Some(b)) = (args.get(0).and_then(|v| v.as_i64()), args.get(1).and_then(|v| v.as_i64())) {
+                if let (Some(a), Some(b)) = (args.first().and_then(|v| v.as_i64()), args.get(1).and_then(|v| v.as_i64())) {
                     let result = self.gcd(a.unsigned_abs(), b.unsigned_abs());
                     steps.push(Step {
                         operation: "gcd".to_string(),
@@ -814,9 +814,9 @@ impl ExecutionEngine {
 
             "lcm" => {
                 rules.push("compute_lcm".to_string());
-                if let (Some(a), Some(b)) = (args.get(0).and_then(|v| v.as_i64()), args.get(1).and_then(|v| v.as_i64())) {
+                if let (Some(a), Some(b)) = (args.first().and_then(|v| v.as_i64()), args.get(1).and_then(|v| v.as_i64())) {
                     let g = self.gcd(a.unsigned_abs(), b.unsigned_abs());
-                    let result = if g == 0 { 0 } else { (a.unsigned_abs() / g) * b.unsigned_abs() };
+                    let result = a.unsigned_abs().checked_div(g).unwrap_or(0) * b.unsigned_abs();
                     steps.push(Step {
                         operation: "lcm".to_string(),
                         description: format!("lcm({}, {}) = {}", a, b, result),
@@ -1551,6 +1551,7 @@ mod tests {
     }
 
     #[test]
+    #[allow(clippy::approx_constant)] // 3.14 is a decimal literal under test, not an approximation of PI
     fn test_mathvalue_as_f64() {
         assert_eq!(MathValue::Integer(5).as_f64(), Some(5.0));
         assert_eq!(MathValue::Float(3.14).as_f64(), Some(3.14));
@@ -1558,6 +1559,7 @@ mod tests {
     }
 
     #[test]
+    #[allow(clippy::approx_constant)] // 3.14 is a decimal literal under test, not an approximation of PI
     fn test_mathvalue_as_i64() {
         assert_eq!(MathValue::Integer(5).as_i64(), Some(5));
         assert_eq!(MathValue::Float(3.0).as_i64(), Some(3));

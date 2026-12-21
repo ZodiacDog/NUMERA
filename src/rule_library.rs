@@ -587,14 +587,14 @@ impl RuleLibrary {
         // Domain index
         self.domain_index
             .entry(domain)
-            .or_insert_with(Vec::new)
+            .or_default()
             .push(id.clone());
 
         // Pattern index
         for pattern in patterns {
             self.pattern_index
                 .entry(pattern)
-                .or_insert_with(Vec::new)
+                .or_default()
                 .push(id.clone());
         }
 
